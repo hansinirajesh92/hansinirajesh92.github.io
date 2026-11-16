@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026-11-16T10:32:22.453Z",
+    "text": "fixed the edges of the photo: the lens focuses on a curved bowl while the sensor is flat, and moving the opening in front of the lens cut the blur across the image by 46%. then i built detectors that measure each aberration (spherical, field curvature, coma, colour) and a report that names what’s holding a lens back. now testing real glasses to fight colour fringes."
+  },
+  {
     "date": "2026-11-12T10:38:43.641Z",
     "text": "building a lens design optimizer from scratch. this week i simulated 1000 imperfect lenses to see how many survive manufacturing: about 69% pass, one of the four errors (the front radius) does most of the damage, and letting the camera refocus saves all of them. now working on the edges of the photo"
   }
